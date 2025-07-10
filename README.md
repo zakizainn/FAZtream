@@ -4,7 +4,7 @@
 
 ---
 
-## 🚀 Fitur Utama
+## 🚀 Infrastruktur
 
 ### 🎥 Backend (FastAPI)
 - Rekomendasi film berbasis **TF-IDF + Cosine Similarity**

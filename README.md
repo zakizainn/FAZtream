@@ -24,7 +24,7 @@
 |---------|-----------|
 | Backend | FastAPI, SQLAlchemy, PostgreSQL, TF-IDF, Cosine Similarity |
 | Frontend | Next.js, Tailwind CSS |
-| Deployment | Docker, Docker Compose |
+| Deployment | Docker |
 
 ---
 
